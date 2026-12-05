@@ -1,0 +1,1848 @@
+{
+ "schema_version": 1,
+ "grid": {
+  "width": 17,
+  "height": 32,
+  "own_max_y": 15,
+  "river": [16,17],
+  "lane_x": {
+   "left": 4,
+   "right": 14
+  },
+  "center_x": 9
+ },
+ "cards": {
+  "hog_rider": {
+   "name": "Hog Rider",
+   "elixir": 4,
+   "type": "troop",
+   "flying": false,
+   "hits_air": false,
+   "buildings_only": true,
+   "splash": false,
+   "swarm": false,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 2.0,
+   "threat": 7,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "musketeer": {
+   "name": "Musketeer",
+   "elixir": 4,
+   "type": "troop",
+   "flying": false,
+   "hits_air": true,
+   "buildings_only": false,
+   "splash": false,
+   "swarm": false,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 1.0,
+   "threat": 5,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "ice_golem": {
+   "name": "Ice Golem",
+   "elixir": 2,
+   "type": "troop",
+   "flying": false,
+   "hits_air": false,
+   "buildings_only": true,
+   "splash": false,
+   "swarm": false,
+   "tank": true,
+   "deploy_anywhere": false,
+   "speed": 0.75,
+   "threat": 2,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "ice_spirit": {
+   "name": "Ice Spirit",
+   "elixir": 1,
+   "type": "troop",
+   "flying": false,
+   "hits_air": true,
+   "buildings_only": false,
+   "splash": true,
+   "swarm": false,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 2.0,
+   "threat": 1,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "skeletons": {
+   "name": "Skeletons",
+   "elixir": 1,
+   "type": "troop",
+   "flying": false,
+   "hits_air": false,
+   "buildings_only": false,
+   "splash": false,
+   "swarm": true,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 1.5,
+   "threat": 1,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "cannon": {
+   "name": "Cannon",
+   "elixir": 3,
+   "type": "building",
+   "flying": false,
+   "hits_air": false,
+   "buildings_only": false,
+   "splash": false,
+   "swarm": false,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 0,
+   "threat": 1,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "fireball": {
+   "name": "Fireball",
+   "elixir": 4,
+   "type": "spell",
+   "flying": false,
+   "hits_air": true,
+   "buildings_only": false,
+   "splash": true,
+   "swarm": false,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 0,
+   "threat": 3,
+   "spell_radius": 2.5,
+   "spell_delay_s": 1.0
+  },
+  "the_log": {
+   "name": "The Log",
+   "elixir": 2,
+   "type": "spell",
+   "flying": false,
+   "hits_air": false,
+   "buildings_only": false,
+   "splash": true,
+   "swarm": false,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 0,
+   "threat": 2,
+   "spell_radius": 1.5,
+   "spell_delay_s": 0.3
+  },
+  "golem": {
+   "name": "Golem",
+   "elixir": 8,
+   "type": "troop",
+   "flying": false,
+   "hits_air": false,
+   "buildings_only": true,
+   "splash": false,
+   "swarm": false,
+   "tank": true,
+   "deploy_anywhere": false,
+   "speed": 0.75,
+   "threat": 9,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "night_witch": {
+   "name": "Night Witch",
+   "elixir": 4,
+   "type": "troop",
+   "flying": false,
+   "hits_air": false,
+   "buildings_only": false,
+   "splash": false,
+   "swarm": true,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 1.0,
+   "threat": 5,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "baby_dragon": {
+   "name": "Baby Dragon",
+   "elixir": 4,
+   "type": "troop",
+   "flying": true,
+   "hits_air": true,
+   "buildings_only": false,
+   "splash": true,
+   "swarm": false,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 1.5,
+   "threat": 4,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "lumberjack": {
+   "name": "Lumberjack",
+   "elixir": 4,
+   "type": "troop",
+   "flying": false,
+   "hits_air": false,
+   "buildings_only": false,
+   "splash": false,
+   "swarm": false,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 2.0,
+   "threat": 5,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "mega_minion": {
+   "name": "Mega Minion",
+   "elixir": 3,
+   "type": "troop",
+   "flying": true,
+   "hits_air": true,
+   "buildings_only": false,
+   "splash": false,
+   "swarm": false,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 1.0,
+   "threat": 3,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "tornado": {
+   "name": "Tornado",
+   "elixir": 3,
+   "type": "spell",
+   "flying": false,
+   "hits_air": true,
+   "buildings_only": false,
+   "splash": true,
+   "swarm": false,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 0,
+   "threat": 2,
+   "spell_radius": 3.0,
+   "spell_delay_s": 0.5
+  },
+  "lightning": {
+   "name": "Lightning",
+   "elixir": 6,
+   "type": "spell",
+   "flying": false,
+   "hits_air": true,
+   "buildings_only": false,
+   "splash": true,
+   "swarm": false,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 0,
+   "threat": 4,
+   "spell_radius": 3.5,
+   "spell_delay_s": 1.0
+  },
+  "barbarian_barrel": {
+   "name": "Barbarian Barrel",
+   "elixir": 2,
+   "type": "spell",
+   "flying": false,
+   "hits_air": false,
+   "buildings_only": false,
+   "splash": true,
+   "swarm": false,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 0,
+   "threat": 2,
+   "spell_radius": 1.5,
+   "spell_delay_s": 0.3
+  },
+  "goblin_barrel": {
+   "name": "Goblin Barrel",
+   "elixir": 3,
+   "type": "spell",
+   "flying": false,
+   "hits_air": false,
+   "buildings_only": false,
+   "splash": false,
+   "swarm": true,
+   "tank": false,
+   "deploy_anywhere": true,
+   "speed": 1.5,
+   "threat": 6,
+   "spell_radius": 1.5,
+   "spell_delay_s": 1.1
+  },
+  "princess": {
+   "name": "Princess",
+   "elixir": 3,
+   "type": "troop",
+   "flying": false,
+   "hits_air": true,
+   "buildings_only": false,
+   "splash": true,
+   "swarm": false,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 1.0,
+   "threat": 3,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "goblin_gang": {
+   "name": "Goblin Gang",
+   "elixir": 3,
+   "type": "troop",
+   "flying": false,
+   "hits_air": false,
+   "buildings_only": false,
+   "splash": false,
+   "swarm": true,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 2.0,
+   "threat": 3,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "knight": {
+   "name": "Knight",
+   "elixir": 3,
+   "type": "troop",
+   "flying": false,
+   "hits_air": false,
+   "buildings_only": false,
+   "splash": false,
+   "swarm": false,
+   "tank": true,
+   "deploy_anywhere": false,
+   "speed": 1.0,
+   "threat": 3,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "inferno_tower": {
+   "name": "Inferno Tower",
+   "elixir": 5,
+   "type": "building",
+   "flying": false,
+   "hits_air": true,
+   "buildings_only": false,
+   "splash": false,
+   "swarm": false,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 0,
+   "threat": 1,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "rocket": {
+   "name": "Rocket",
+   "elixir": 6,
+   "type": "spell",
+   "flying": false,
+   "hits_air": true,
+   "buildings_only": false,
+   "splash": true,
+   "swarm": false,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 0,
+   "threat": 5,
+   "spell_radius": 2.0,
+   "spell_delay_s": 1.5
+  },
+  "giant": {
+   "name": "Giant",
+   "elixir": 5,
+   "type": "troop",
+   "flying": false,
+   "hits_air": false,
+   "buildings_only": true,
+   "splash": false,
+   "swarm": false,
+   "tank": true,
+   "deploy_anywhere": false,
+   "speed": 0.75,
+   "threat": 7,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "pekka": {
+   "name": "P.E.K.K.A",
+   "elixir": 7,
+   "type": "troop",
+   "flying": false,
+   "hits_air": false,
+   "buildings_only": false,
+   "splash": false,
+   "swarm": false,
+   "tank": true,
+   "deploy_anywhere": false,
+   "speed": 0.75,
+   "threat": 8,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "balloon": {
+   "name": "Balloon",
+   "elixir": 5,
+   "type": "troop",
+   "flying": true,
+   "hits_air": false,
+   "buildings_only": true,
+   "splash": false,
+   "swarm": false,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 1.0,
+   "threat": 8,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "royal_giant": {
+   "name": "Royal Giant",
+   "elixir": 6,
+   "type": "troop",
+   "flying": false,
+   "hits_air": false,
+   "buildings_only": true,
+   "splash": false,
+   "swarm": false,
+   "tank": true,
+   "deploy_anywhere": false,
+   "speed": 0.75,
+   "threat": 7,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "x_bow": {
+   "name": "X-Bow",
+   "elixir": 6,
+   "type": "building",
+   "flying": false,
+   "hits_air": false,
+   "buildings_only": false,
+   "splash": false,
+   "swarm": false,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 0,
+   "threat": 7,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "miner": {
+   "name": "Miner",
+   "elixir": 3,
+   "type": "troop",
+   "flying": false,
+   "hits_air": false,
+   "buildings_only": false,
+   "splash": false,
+   "swarm": false,
+   "tank": false,
+   "deploy_anywhere": true,
+   "speed": 1.5,
+   "threat": 4,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "minion_horde": {
+   "name": "Minion Horde",
+   "elixir": 5,
+   "type": "troop",
+   "flying": true,
+   "hits_air": true,
+   "buildings_only": false,
+   "splash": false,
+   "swarm": true,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 1.5,
+   "threat": 6,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "minions": {
+   "name": "Minions",
+   "elixir": 3,
+   "type": "troop",
+   "flying": true,
+   "hits_air": true,
+   "buildings_only": false,
+   "splash": false,
+   "swarm": true,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 1.5,
+   "threat": 3,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "wizard": {
+   "name": "Wizard",
+   "elixir": 5,
+   "type": "troop",
+   "flying": false,
+   "hits_air": true,
+   "buildings_only": false,
+   "splash": true,
+   "swarm": false,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 1.0,
+   "threat": 5,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "witch": {
+   "name": "Witch",
+   "elixir": 5,
+   "type": "troop",
+   "flying": false,
+   "hits_air": true,
+   "buildings_only": false,
+   "splash": true,
+   "swarm": false,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 1.0,
+   "threat": 5,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "skeleton_army": {
+   "name": "Skeleton Army",
+   "elixir": 3,
+   "type": "troop",
+   "flying": false,
+   "hits_air": false,
+   "buildings_only": false,
+   "splash": false,
+   "swarm": true,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 1.5,
+   "threat": 5,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "mega_knight": {
+   "name": "Mega Knight",
+   "elixir": 7,
+   "type": "troop",
+   "flying": false,
+   "hits_air": false,
+   "buildings_only": false,
+   "splash": true,
+   "swarm": false,
+   "tank": true,
+   "deploy_anywhere": false,
+   "speed": 1.0,
+   "threat": 8,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "electro_wizard": {
+   "name": "Electro Wizard",
+   "elixir": 4,
+   "type": "troop",
+   "flying": false,
+   "hits_air": true,
+   "buildings_only": false,
+   "splash": false,
+   "swarm": false,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 1.5,
+   "threat": 4,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "valkyrie": {
+   "name": "Valkyrie",
+   "elixir": 4,
+   "type": "troop",
+   "flying": false,
+   "hits_air": false,
+   "buildings_only": false,
+   "splash": true,
+   "swarm": false,
+   "tank": true,
+   "deploy_anywhere": false,
+   "speed": 1.0,
+   "threat": 4,
+   "spell_radius": 0,
+   "spell_delay_s": 0
+  },
+  "zap": {
+   "name": "Zap",
+   "elixir": 2,
+   "type": "spell",
+   "flying": false,
+   "hits_air": true,
+   "buildings_only": false,
+   "splash": true,
+   "swarm": false,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 0,
+   "threat": 1,
+   "spell_radius": 2.5,
+   "spell_delay_s": 0.2
+  },
+  "arrows": {
+   "name": "Arrows",
+   "elixir": 3,
+   "type": "spell",
+   "flying": false,
+   "hits_air": true,
+   "buildings_only": false,
+   "splash": true,
+   "swarm": false,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 0,
+   "threat": 2,
+   "spell_radius": 4.0,
+   "spell_delay_s": 1.0
+  },
+  "poison": {
+   "name": "Poison",
+   "elixir": 4,
+   "type": "spell",
+   "flying": false,
+   "hits_air": true,
+   "buildings_only": false,
+   "splash": true,
+   "swarm": false,
+   "tank": false,
+   "deploy_anywhere": false,
+   "speed": 0,
+   "threat": 3,
+   "spell_radius": 3.5,
+   "spell_delay_s": 1.0
+  }
+ },
+ "decks": [
+  {
+   "deck_id": "hog_2_6",
+   "name": "Hog 2.6 Cycle",
+   "archetype": "cycle",
+   "cards": [
+    "hog_rider",
+    "musketeer",
+    "ice_golem",
+    "ice_spirit",
+    "skeletons",
+    "cannon",
+    "fireball",
+    "the_log"
+   ],
+   "elixir_thresholds": {
+    "defend_min": 1,
+    "push_min": 7,
+    "spell_cycle_min": 4,
+    "leak_warn": 9.5
+   },
+   "counters": {
+    "hog_rider": [
+     {
+      "card": "cannon",
+      "anchor": "CENTER_PULL",
+      "effectiveness": 0.9
+     },
+     {
+      "card": "skeletons",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "ice_golem",
+      "anchor": "CENTER_PULL",
+      "effectiveness": 0.6
+     }
+    ],
+    "golem": [
+     {
+      "card": "cannon",
+      "anchor": "CENTER_PULL",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "skeletons",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.6
+     },
+     {
+      "card": "musketeer",
+      "anchor": "BEHIND_TOWER",
+      "effectiveness": 0.6
+     }
+    ],
+    "giant": [
+     {
+      "card": "cannon",
+      "anchor": "CENTER_PULL",
+      "effectiveness": 0.8
+     },
+     {
+      "card": "skeletons",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.7
+     }
+    ],
+    "royal_giant": [
+     {
+      "card": "cannon",
+      "anchor": "CENTER_PULL",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "skeletons",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.6
+     }
+    ],
+    "balloon": [
+     {
+      "card": "musketeer",
+      "anchor": "TOWER_FRONT",
+      "effectiveness": 0.8
+     },
+     {
+      "card": "ice_spirit",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.4
+     }
+    ],
+    "pekka": [
+     {
+      "card": "skeletons",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "cannon",
+      "anchor": "CENTER_PULL",
+      "effectiveness": 0.6
+     },
+     {
+      "card": "ice_golem",
+      "anchor": "KITE",
+      "effectiveness": 0.5
+     }
+    ],
+    "mega_knight": [
+     {
+      "card": "ice_golem",
+      "anchor": "KITE",
+      "effectiveness": 0.6
+     },
+     {
+      "card": "cannon",
+      "anchor": "CENTER_PULL",
+      "effectiveness": 0.6
+     },
+     {
+      "card": "skeletons",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.6
+     }
+    ],
+    "goblin_barrel": [
+     {
+      "card": "the_log",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.95
+     },
+     {
+      "card": "ice_spirit",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.6
+     }
+    ],
+    "goblin_gang": [
+     {
+      "card": "the_log",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.9
+     },
+     {
+      "card": "ice_spirit",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.5
+     }
+    ],
+    "skeleton_army": [
+     {
+      "card": "the_log",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.95
+     },
+     {
+      "card": "ice_spirit",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.7
+     }
+    ],
+    "minion_horde": [
+     {
+      "card": "fireball",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.85
+     },
+     {
+      "card": "musketeer",
+      "anchor": "TOWER_FRONT",
+      "effectiveness": 0.5
+     }
+    ],
+    "minions": [
+     {
+      "card": "ice_spirit",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "musketeer",
+      "anchor": "TOWER_FRONT",
+      "effectiveness": 0.7
+     }
+    ],
+    "wizard": [
+     {
+      "card": "fireball",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.8
+     },
+     {
+      "card": "ice_golem",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.4
+     }
+    ],
+    "witch": [
+     {
+      "card": "fireball",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "ice_golem",
+      "anchor": "KITE",
+      "effectiveness": 0.5
+     }
+    ],
+    "musketeer": [
+     {
+      "card": "fireball",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.8
+     }
+    ],
+    "miner": [
+     {
+      "card": "skeletons",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.8
+     },
+     {
+      "card": "ice_spirit",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.6
+     }
+    ],
+    "x_bow": [
+     {
+      "card": "ice_golem",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.6
+     },
+     {
+      "card": "musketeer",
+      "anchor": "TOWER_FRONT",
+      "effectiveness": 0.4
+     }
+    ],
+    "lumberjack": [
+     {
+      "card": "skeletons",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "cannon",
+      "anchor": "CENTER_PULL",
+      "effectiveness": 0.6
+     }
+    ],
+    "baby_dragon": [
+     {
+      "card": "musketeer",
+      "anchor": "TOWER_FRONT",
+      "effectiveness": 0.7
+     }
+    ],
+    "night_witch": [
+     {
+      "card": "musketeer",
+      "anchor": "TOWER_FRONT",
+      "effectiveness": 0.5
+     },
+     {
+      "card": "ice_golem",
+      "anchor": "KITE",
+      "effectiveness": 0.4
+     }
+    ],
+    "electro_wizard": [
+     {
+      "card": "fireball",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.7
+     }
+    ],
+    "princess": [
+     {
+      "card": "the_log",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.9
+     }
+    ],
+    "knight": [
+     {
+      "card": "skeletons",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "ice_golem",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.5
+     }
+    ],
+    "valkyrie": [
+     {
+      "card": "ice_golem",
+      "anchor": "KITE",
+      "effectiveness": 0.6
+     },
+     {
+      "card": "cannon",
+      "anchor": "CENTER_PULL",
+      "effectiveness": 0.5
+     }
+    ]
+   },
+   "placement_heatmap": [
+    [0.0,0.0,0.01,0.02,0.01,0.0,0.01,0.04,0.09,0.11,0.09,0.04,0.01,0.0,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,0.0,0.0,0.0,0.0],
+    [0.0,0.02,0.07,0.1,0.07,0.02,0.04,0.14,0.26,0.33,0.26,0.14,0.04,0.05,0.08,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.06,0.09,0.06,0.01,0.0,0.0,0.0,0.0],
+    [0.01,0.07,0.2,0.28,0.2,0.07,0.09,0.26,0.51,0.64,0.51,0.26,0.09,0.22,0.36,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.06,0.26,0.42,0.26,0.06,0.0,0.0,0.0,0.0],
+    [0.02,0.1,0.28,0.4,0.28,0.1,0.11,0.33,0.64,0.8,0.64,0.33,0.11,0.36,0.6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.09,0.42,0.7,0.42,0.09,0.01,0.0,0.0,0.0],
+    [0.01,0.07,0.2,0.28,0.2,0.07,0.09,0.26,0.51,0.64,0.51,0.26,0.09,0.22,0.36,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.06,0.26,0.42,0.26,0.06,0.0,0.0,0.0,0.0],
+    [0.0,0.02,0.07,0.1,0.07,0.02,0.04,0.14,0.26,0.33,0.26,0.14,0.06,0.05,0.08,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.06,0.09,0.06,0.01,0.0,0.0,0.0,0.0],
+    [0.0,0.0,0.01,0.02,0.01,0.0,0.01,0.06,0.17,0.33,0.41,0.33,0.17,0.06,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,0.0,0.0,0.0,0.0],
+    [0.0,0.0,0.0,0.0,0.0,0.0,0.02,0.11,0.33,0.64,0.8,0.64,0.33,0.11,0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],
+    [0.0,0.0,0.0,0.0,0.0,0.0,0.03,0.14,0.41,0.8,1.0,0.8,0.41,0.14,0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],
+    [0.0,0.0,0.0,0.0,0.0,0.0,0.02,0.11,0.33,0.64,0.8,0.64,0.33,0.11,0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],
+    [0.0,0.0,0.01,0.02,0.01,0.0,0.01,0.06,0.17,0.33,0.41,0.33,0.17,0.06,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,0.0,0.0,0.0,0.0],
+    [0.0,0.02,0.07,0.1,0.07,0.02,0.04,0.14,0.26,0.33,0.26,0.14,0.06,0.05,0.08,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.06,0.09,0.06,0.01,0.0,0.0,0.0,0.0],
+    [0.01,0.07,0.2,0.28,0.2,0.07,0.09,0.26,0.51,0.64,0.51,0.26,0.09,0.22,0.36,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.06,0.26,0.42,0.26,0.06,0.0,0.0,0.0,0.0],
+    [0.02,0.1,0.28,0.4,0.28,0.1,0.11,0.33,0.64,0.8,0.64,0.33,0.11,0.36,0.6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.09,0.42,0.7,0.42,0.09,0.01,0.0,0.0,0.0],
+    [0.01,0.07,0.2,0.28,0.2,0.07,0.09,0.26,0.51,0.64,0.51,0.26,0.09,0.22,0.36,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.06,0.26,0.42,0.26,0.06,0.0,0.0,0.0,0.0],
+    [0.0,0.02,0.07,0.1,0.07,0.02,0.04,0.14,0.26,0.33,0.26,0.14,0.04,0.05,0.08,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.06,0.09,0.06,0.01,0.0,0.0,0.0,0.0],
+    [0.0,0.0,0.01,0.02,0.01,0.0,0.01,0.04,0.09,0.11,0.09,0.04,0.01,0.0,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,0.0,0.0,0.0,0.0]
+   ],
+   "win_condition": {
+    "primary": "hog_rider",
+    "summary": "Defend cheaply, answer with Hog at the bridge; cycle back to Hog faster than their counter.",
+    "script": [
+     {
+      "when": {
+       "mode": "COUNTERPUSH",
+       "card_in_hand": "hog_rider",
+       "elixir_gte": 4
+      },
+      "do": {
+       "action": "PUSH",
+       "card": "hog_rider",
+       "anchor": "BRIDGE",
+       "lane": "same_as_ally"
+      },
+      "reason": "Counterpush: Hog joins the surviving defenders"
+     },
+     {
+      "when": {
+       "mode": "OVERTIME",
+       "card_in_hand": "hog_rider",
+       "elixir_gte": 6
+      },
+      "do": {
+       "action": "PUSH",
+       "card": "hog_rider",
+       "anchor": "BRIDGE",
+       "lane": "weak"
+      },
+      "reason": "Overtime: Hog on the weaker tower with backup elixir"
+     },
+     {
+      "when": {
+       "mode": "SPELL_CYCLE",
+       "enemy_tower_hp_lte": 600,
+       "card_in_hand": "fireball",
+       "elixir_gte": 4
+      },
+      "do": {
+       "action": "SPELL",
+       "card": "fireball",
+       "anchor": "ENEMY_TOWER",
+       "lane": "weak"
+      },
+      "reason": "Tower is in Fireball range: spell-cycle it"
+     },
+     {
+      "when": {
+       "mode": "SPELL_CYCLE",
+       "card_in_hand": "hog_rider",
+       "elixir_gte": 7
+      },
+      "do": {
+       "action": "PUSH",
+       "card": "hog_rider",
+       "anchor": "BRIDGE",
+       "lane": "weak"
+      },
+      "reason": "Hog with 3 elixir left for their answer"
+     },
+     {
+      "when": {
+       "mode": "SPELL_CYCLE",
+       "card_in_hand": "hog_rider",
+       "enemy_elixir_lte": 3,
+       "elixir_gte": 4
+      },
+      "do": {
+       "action": "PUSH",
+       "card": "hog_rider",
+       "anchor": "BRIDGE",
+       "lane": "weak"
+      },
+      "reason": "Opponent is low on elixir: punish now"
+     },
+     {
+      "when": {
+       "mode": "SPELL_CYCLE",
+       "elixir_gte": 9
+      },
+      "do": {
+       "action": "CYCLE",
+       "card": "cheapest",
+       "anchor": "BEHIND_TOWER",
+       "lane": "weak"
+      },
+      "reason": "Don't leak elixir: cycle the cheapest card"
+     }
+    ]
+   }
+  },
+  {
+   "deck_id": "golem_beatdown",
+   "name": "Golem Beatdown",
+   "archetype": "beatdown",
+   "cards": [
+    "golem",
+    "night_witch",
+    "baby_dragon",
+    "lumberjack",
+    "mega_minion",
+    "tornado",
+    "lightning",
+    "barbarian_barrel"
+   ],
+   "elixir_thresholds": {
+    "defend_min": 2,
+    "push_min": 8,
+    "spell_cycle_min": 6,
+    "leak_warn": 9.8
+   },
+   "counters": {
+    "hog_rider": [
+     {
+      "card": "lumberjack",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "mega_minion",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.6
+     },
+     {
+      "card": "tornado",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.5
+     }
+    ],
+    "giant": [
+     {
+      "card": "lumberjack",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "mega_minion",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.6
+     }
+    ],
+    "royal_giant": [
+     {
+      "card": "lumberjack",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "mega_minion",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.6
+     }
+    ],
+    "balloon": [
+     {
+      "card": "mega_minion",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.8
+     },
+     {
+      "card": "baby_dragon",
+      "anchor": "TOWER_FRONT",
+      "effectiveness": 0.6
+     },
+     {
+      "card": "tornado",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.6
+     }
+    ],
+    "pekka": [
+     {
+      "card": "mega_minion",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "night_witch",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.5
+     }
+    ],
+    "mega_knight": [
+     {
+      "card": "mega_minion",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "baby_dragon",
+      "anchor": "TOWER_FRONT",
+      "effectiveness": 0.5
+     }
+    ],
+    "goblin_barrel": [
+     {
+      "card": "barbarian_barrel",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.9
+     },
+     {
+      "card": "baby_dragon",
+      "anchor": "BEHIND_TOWER",
+      "effectiveness": 0.7
+     }
+    ],
+    "goblin_gang": [
+     {
+      "card": "barbarian_barrel",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.85
+     },
+     {
+      "card": "baby_dragon",
+      "anchor": "TOWER_FRONT",
+      "effectiveness": 0.8
+     }
+    ],
+    "skeleton_army": [
+     {
+      "card": "baby_dragon",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.9
+     },
+     {
+      "card": "barbarian_barrel",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.9
+     }
+    ],
+    "minion_horde": [
+     {
+      "card": "baby_dragon",
+      "anchor": "TOWER_FRONT",
+      "effectiveness": 0.8
+     },
+     {
+      "card": "tornado",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.6
+     }
+    ],
+    "minions": [
+     {
+      "card": "baby_dragon",
+      "anchor": "TOWER_FRONT",
+      "effectiveness": 0.8
+     },
+     {
+      "card": "mega_minion",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.6
+     }
+    ],
+    "wizard": [
+     {
+      "card": "lumberjack",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "lightning",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.7
+     }
+    ],
+    "witch": [
+     {
+      "card": "lumberjack",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "lightning",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.7
+     }
+    ],
+    "musketeer": [
+     {
+      "card": "lumberjack",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "lightning",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.6
+     }
+    ],
+    "miner": [
+     {
+      "card": "lumberjack",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.6
+     },
+     {
+      "card": "mega_minion",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.6
+     }
+    ],
+    "x_bow": [
+     {
+      "card": "lightning",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "lumberjack",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.6
+     }
+    ],
+    "inferno_tower": [
+     {
+      "card": "lightning",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.9
+     }
+    ],
+    "golem": [
+     {
+      "card": "mega_minion",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.6
+     },
+     {
+      "card": "lumberjack",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.6
+     }
+    ],
+    "valkyrie": [
+     {
+      "card": "mega_minion",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "baby_dragon",
+      "anchor": "TOWER_FRONT",
+      "effectiveness": 0.6
+     }
+    ],
+    "knight": [
+     {
+      "card": "mega_minion",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.7
+     }
+    ],
+    "princess": [
+     {
+      "card": "barbarian_barrel",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.9
+     }
+    ]
+   },
+   "placement_heatmap": [
+    [0.8,0.64,0.33,0.11,0.02,0.0,0.01,0.03,0.07,0.08,0.07,0.03,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,0.0,0.0,0.0,0.0],
+    [1.0,0.8,0.41,0.14,0.03,0.01,0.03,0.1,0.2,0.25,0.2,0.1,0.03,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.05,0.08,0.05,0.01,0.0,0.0,0.0,0.0],
+    [0.8,0.64,0.33,0.11,0.02,0.01,0.07,0.2,0.38,0.48,0.38,0.2,0.07,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.22,0.36,0.22,0.05,0.0,0.0,0.0,0.0],
+    [0.41,0.33,0.17,0.06,0.01,0.02,0.08,0.25,0.48,0.6,0.48,0.25,0.08,0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.08,0.36,0.6,0.36,0.08,0.01,0.0,0.0,0.0],
+    [0.14,0.11,0.06,0.02,0.01,0.02,0.07,0.2,0.38,0.48,0.38,0.2,0.07,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.22,0.36,0.22,0.05,0.0,0.0,0.0,0.0],
+    [0.11,0.09,0.04,0.01,0.02,0.05,0.1,0.14,0.2,0.25,0.2,0.1,0.03,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.05,0.08,0.05,0.01,0.0,0.0,0.0,0.0],
+    [0.33,0.26,0.14,0.04,0.04,0.1,0.18,0.27,0.3,0.27,0.18,0.1,0.04,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,0.0,0.0,0.0,0.0],
+    [0.64,0.51,0.26,0.09,0.06,0.14,0.27,0.39,0.44,0.39,0.27,0.14,0.06,0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],
+    [0.8,0.64,0.33,0.11,0.07,0.16,0.3,0.44,0.5,0.44,0.3,0.16,0.07,0.02,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],
+    [0.64,0.51,0.26,0.09,0.06,0.14,0.27,0.39,0.44,0.39,0.27,0.14,0.06,0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],
+    [0.33,0.26,0.14,0.04,0.04,0.1,0.18,0.27,0.3,0.27,0.18,0.1,0.04,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,0.0,0.0,0.0,0.0],
+    [0.11,0.09,0.04,0.01,0.02,0.05,0.1,0.14,0.2,0.25,0.2,0.1,0.03,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.05,0.08,0.05,0.01,0.0,0.0,0.0,0.0],
+    [0.14,0.11,0.06,0.02,0.01,0.02,0.07,0.2,0.38,0.48,0.38,0.2,0.07,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.22,0.36,0.22,0.05,0.0,0.0,0.0,0.0],
+    [0.41,0.33,0.17,0.06,0.01,0.02,0.08,0.25,0.48,0.6,0.48,0.25,0.08,0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.08,0.36,0.6,0.36,0.08,0.01,0.0,0.0,0.0],
+    [0.8,0.64,0.33,0.11,0.02,0.01,0.07,0.2,0.38,0.48,0.38,0.2,0.07,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.22,0.36,0.22,0.05,0.0,0.0,0.0,0.0],
+    [1.0,0.8,0.41,0.14,0.03,0.01,0.03,0.1,0.2,0.25,0.2,0.1,0.03,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.05,0.08,0.05,0.01,0.0,0.0,0.0,0.0],
+    [0.8,0.64,0.33,0.11,0.02,0.0,0.01,0.03,0.07,0.08,0.07,0.03,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,0.0,0.0,0.0,0.0]
+   ],
+   "win_condition": {
+    "primary": "golem",
+    "summary": "Take tower damage early, build to 10, drop Golem in the back, stack support behind it.",
+    "script": [
+     {
+      "when": {
+       "mode": "COUNTERPUSH",
+       "ally_value_gte": 8,
+       "card_in_hand": "night_witch",
+       "elixir_gte": 4
+      },
+      "do": {
+       "action": "PUSH",
+       "card": "night_witch",
+       "anchor": "BEHIND_TANK",
+       "lane": "same_as_ally"
+      },
+      "reason": "Support the Golem: Night Witch behind it"
+     },
+     {
+      "when": {
+       "mode": "COUNTERPUSH",
+       "ally_value_gte": 8,
+       "card_in_hand": "baby_dragon",
+       "elixir_gte": 4
+      },
+      "do": {
+       "action": "PUSH",
+       "card": "baby_dragon",
+       "anchor": "BEHIND_TANK",
+       "lane": "same_as_ally"
+      },
+      "reason": "Support the Golem: Baby Dragon behind it"
+     },
+     {
+      "when": {
+       "mode": "OVERTIME",
+       "card_in_hand": "golem",
+       "elixir_gte": 8
+      },
+      "do": {
+       "action": "PUSH",
+       "card": "golem",
+       "anchor": "BACK_CORNER",
+       "lane": "weak"
+      },
+      "reason": "Overtime: Golem in the back of the weak lane"
+     },
+     {
+      "when": {
+       "mode": "SPELL_CYCLE",
+       "time_left_lte": 60,
+       "card_in_hand": "golem",
+       "elixir_gte": 8
+      },
+      "do": {
+       "action": "PUSH",
+       "card": "golem",
+       "anchor": "BACK_CORNER",
+       "lane": "weak"
+      },
+      "reason": "Double elixir: Golem now, support follows"
+     },
+     {
+      "when": {
+       "mode": "SPELL_CYCLE",
+       "card_in_hand": "golem",
+       "elixir_gte": 10
+      },
+      "do": {
+       "action": "PUSH",
+       "card": "golem",
+       "anchor": "BACK_CORNER",
+       "lane": "weak"
+      },
+      "reason": "Full elixir: start the Golem push in the back"
+     },
+     {
+      "when": {
+       "mode": "SPELL_CYCLE",
+       "enemy_tower_hp_lte": 900,
+       "card_in_hand": "lightning",
+       "elixir_gte": 6
+      },
+      "do": {
+       "action": "SPELL",
+       "card": "lightning",
+       "anchor": "ENEMY_TOWER",
+       "lane": "weak"
+      },
+      "reason": "Lightning can finish the tower"
+     },
+     {
+      "when": {
+       "mode": "SPELL_CYCLE",
+       "elixir_gte": 9.8
+      },
+      "do": {
+       "action": "CYCLE",
+       "card": "cheapest",
+       "anchor": "BEHIND_KING",
+       "lane": "weak"
+      },
+      "reason": "Golem not in hand: cycle cheaply behind the king"
+     },
+     {
+      "when": {
+       "mode": "SPELL_CYCLE"
+      },
+      "do": {
+       "action": "WAIT",
+       "card": null,
+       "anchor": null,
+       "lane": "weak"
+      },
+      "reason": "Build elixir for the Golem push"
+     }
+    ]
+   }
+  },
+  {
+   "deck_id": "log_bait",
+   "name": "Log Bait",
+   "archetype": "bait",
+   "cards": [
+    "goblin_barrel",
+    "princess",
+    "goblin_gang",
+    "knight",
+    "inferno_tower",
+    "rocket",
+    "ice_spirit",
+    "the_log"
+   ],
+   "elixir_thresholds": {
+    "defend_min": 1,
+    "push_min": 6,
+    "spell_cycle_min": 6,
+    "leak_warn": 9.5
+   },
+   "counters": {
+    "hog_rider": [
+     {
+      "card": "inferno_tower",
+      "anchor": "CENTER_PULL",
+      "effectiveness": 0.9
+     },
+     {
+      "card": "goblin_gang",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "knight",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.5
+     }
+    ],
+    "golem": [
+     {
+      "card": "inferno_tower",
+      "anchor": "CENTER_PULL",
+      "effectiveness": 0.95
+     }
+    ],
+    "giant": [
+     {
+      "card": "inferno_tower",
+      "anchor": "CENTER_PULL",
+      "effectiveness": 0.9
+     }
+    ],
+    "royal_giant": [
+     {
+      "card": "inferno_tower",
+      "anchor": "CENTER_PULL",
+      "effectiveness": 0.9
+     }
+    ],
+    "pekka": [
+     {
+      "card": "inferno_tower",
+      "anchor": "CENTER_PULL",
+      "effectiveness": 0.9
+     },
+     {
+      "card": "goblin_gang",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.6
+     }
+    ],
+    "mega_knight": [
+     {
+      "card": "inferno_tower",
+      "anchor": "CENTER_PULL",
+      "effectiveness": 0.8
+     },
+     {
+      "card": "knight",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.5
+     }
+    ],
+    "balloon": [
+     {
+      "card": "inferno_tower",
+      "anchor": "CENTER_PULL",
+      "effectiveness": 0.9
+     },
+     {
+      "card": "ice_spirit",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.4
+     }
+    ],
+    "goblin_barrel": [
+     {
+      "card": "the_log",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.95
+     }
+    ],
+    "goblin_gang": [
+     {
+      "card": "the_log",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.9
+     },
+     {
+      "card": "princess",
+      "anchor": "TOWER_FRONT",
+      "effectiveness": 0.6
+     }
+    ],
+    "skeleton_army": [
+     {
+      "card": "the_log",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.95
+     },
+     {
+      "card": "princess",
+      "anchor": "BEHIND_TOWER",
+      "effectiveness": 0.6
+     }
+    ],
+    "minion_horde": [
+     {
+      "card": "princess",
+      "anchor": "BEHIND_TOWER",
+      "effectiveness": 0.7
+     }
+    ],
+    "minions": [
+     {
+      "card": "princess",
+      "anchor": "BEHIND_TOWER",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "goblin_gang",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.6
+     },
+     {
+      "card": "ice_spirit",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.6
+     }
+    ],
+    "wizard": [
+     {
+      "card": "knight",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "rocket",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.6
+     }
+    ],
+    "witch": [
+     {
+      "card": "knight",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "rocket",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.5
+     }
+    ],
+    "musketeer": [
+     {
+      "card": "knight",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.6
+     },
+     {
+      "card": "goblin_gang",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.6
+     }
+    ],
+    "miner": [
+     {
+      "card": "goblin_gang",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "knight",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.7
+     }
+    ],
+    "x_bow": [
+     {
+      "card": "rocket",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.8
+     },
+     {
+      "card": "knight",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.6
+     }
+    ],
+    "lumberjack": [
+     {
+      "card": "goblin_gang",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "knight",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.6
+     }
+    ],
+    "baby_dragon": [
+     {
+      "card": "inferno_tower",
+      "anchor": "CENTER_PULL",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "princess",
+      "anchor": "BEHIND_TOWER",
+      "effectiveness": 0.5
+     }
+    ],
+    "valkyrie": [
+     {
+      "card": "knight",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.6
+     },
+     {
+      "card": "inferno_tower",
+      "anchor": "CENTER_PULL",
+      "effectiveness": 0.6
+     }
+    ],
+    "knight": [
+     {
+      "card": "goblin_gang",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.7
+     },
+     {
+      "card": "knight",
+      "anchor": "INTERCEPT",
+      "effectiveness": 0.6
+     }
+    ],
+    "princess": [
+     {
+      "card": "the_log",
+      "anchor": "ON_TARGET",
+      "effectiveness": 0.9
+     }
+    ]
+   },
+   "placement_heatmap": [
+    [0.0,0.01,0.02,0.03,0.02,0.01,0.04,0.08,0.09,0.08,0.04,0.01,0.0,0.0,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.01,0.01,0.0,0.0,0.0,0.0,0.0],
+    [0.01,0.04,0.11,0.15,0.11,0.04,0.12,0.23,0.29,0.23,0.12,0.04,0.01,0.04,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.02,0.07,0.12,0.07,0.02,0.0,0.0,0.0,0.0],
+    [0.02,0.11,0.3,0.42,0.3,0.11,0.23,0.45,0.56,0.45,0.23,0.08,0.04,0.18,0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.07,0.33,0.55,0.33,0.07,0.01,0.0,0.0,0.0],
+    [0.03,0.15,0.42,0.6,0.42,0.15,0.29,0.56,0.7,0.56,0.29,0.09,0.07,0.3,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.12,0.55,0.9,0.55,0.12,0.01,0.0,0.0,0.0],
+    [0.02,0.11,0.3,0.42,0.3,0.11,0.23,0.45,0.56,0.45,0.23,0.08,0.04,0.18,0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.07,0.33,0.55,0.33,0.07,0.01,0.0,0.0,0.0],
+    [0.01,0.04,0.11,0.15,0.11,0.04,0.12,0.23,0.29,0.23,0.12,0.06,0.02,0.04,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.02,0.07,0.12,0.07,0.02,0.0,0.0,0.0,0.0],
+    [0.0,0.01,0.02,0.03,0.02,0.01,0.06,0.17,0.33,0.41,0.33,0.17,0.06,0.01,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.01,0.01,0.0,0.0,0.0,0.0,0.0],
+    [0.0,0.0,0.0,0.0,0.0,0.02,0.11,0.33,0.64,0.8,0.64,0.33,0.11,0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],
+    [0.0,0.0,0.0,0.0,0.0,0.03,0.14,0.41,0.8,1.0,0.8,0.41,0.14,0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],
+    [0.0,0.0,0.0,0.0,0.0,0.02,0.11,0.33,0.64,0.8,0.64,0.33,0.11,0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],
+    [0.0,0.01,0.02,0.03,0.02,0.01,0.06,0.17,0.33,0.41,0.33,0.17,0.06,0.01,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.01,0.01,0.0,0.0,0.0,0.0,0.0],
+    [0.01,0.04,0.11,0.15,0.11,0.04,0.12,0.23,0.29,0.23,0.12,0.06,0.02,0.04,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.02,0.07,0.12,0.07,0.02,0.0,0.0,0.0,0.0],
+    [0.02,0.11,0.3,0.42,0.3,0.11,0.23,0.45,0.56,0.45,0.23,0.08,0.04,0.18,0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.07,0.33,0.55,0.33,0.07,0.01,0.0,0.0,0.0],
+    [0.03,0.15,0.42,0.6,0.42,0.15,0.29,0.56,0.7,0.56,0.29,0.09,0.07,0.3,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.12,0.55,0.9,0.55,0.12,0.01,0.0,0.0,0.0],
+    [0.02,0.11,0.3,0.42,0.3,0.11,0.23,0.45,0.56,0.45,0.23,0.08,0.04,0.18,0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.07,0.33,0.55,0.33,0.07,0.01,0.0,0.0,0.0],
+    [0.01,0.04,0.11,0.15,0.11,0.04,0.12,0.23,0.29,0.23,0.12,0.04,0.01,0.04,0.07,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.02,0.07,0.12,0.07,0.02,0.0,0.0,0.0,0.0],
+    [0.0,0.01,0.02,0.03,0.02,0.01,0.04,0.08,0.09,0.08,0.04,0.01,0.0,0.0,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.01,0.01,0.0,0.0,0.0,0.0,0.0]
+   ],
+   "win_condition": {
+    "primary": "goblin_barrel",
+    "summary": "Bait out their small spell, then Goblin Barrel; Rocket finishes towers in overtime.",
+    "script": [
+     {
+      "when": {
+       "mode": "OVERTIME",
+       "enemy_tower_hp_lte": 1500,
+       "card_in_hand": "rocket",
+       "elixir_gte": 6
+      },
+      "do": {
+       "action": "SPELL",
+       "card": "rocket",
+       "anchor": "ENEMY_TOWER",
+       "lane": "weak"
+      },
+      "reason": "Overtime: Rocket the damaged tower"
+     },
+     {
+      "when": {
+       "mode": "COUNTERPUSH",
+       "card_in_hand": "goblin_barrel",
+       "elixir_gte": 3
+      },
+      "do": {
+       "action": "PUSH",
+       "card": "goblin_barrel",
+       "anchor": "ENEMY_TOWER",
+       "lane": "same_as_ally"
+      },
+      "reason": "Barrel while their tower targets your counterpush"
+     },
+     {
+      "when": {
+       "mode": "SPELL_CYCLE",
+       "enemy_tower_hp_lte": 1000,
+       "card_in_hand": "rocket",
+       "elixir_gte": 6
+      },
+      "do": {
+       "action": "SPELL",
+       "card": "rocket",
+       "anchor": "ENEMY_TOWER",
+       "lane": "weak"
+      },
+      "reason": "Rocket range: spell-cycle the tower"
+     },
+     {
+      "when": {
+       "mode": "SPELL_CYCLE",
+       "card_in_hand": "goblin_barrel",
+       "elixir_gte": 6
+      },
+      "do": {
+       "action": "PUSH",
+       "card": "goblin_barrel",
+       "anchor": "ENEMY_TOWER",
+       "lane": "weak"
+      },
+      "reason": "Barrel with enough elixir to answer their spell follow-up"
+     },
+     {
+      "when": {
+       "mode": "SPELL_CYCLE",
+       "card_in_hand": "princess",
+       "elixir_gte": 8
+      },
+      "do": {
+       "action": "PUSH",
+       "card": "princess",
+       "anchor": "BRIDGE",
+       "lane": "weak"
+      },
+      "reason": "Princess at the bridge baits their small spell"
+     },
+     {
+      "when": {
+       "mode": "SPELL_CYCLE",
+       "elixir_gte": 9.5
+      },
+      "do": {
+       "action": "CYCLE",
+       "card": "cheapest",
+       "anchor": "BEHIND_TOWER",
+       "lane": "weak"
+      },
+      "reason": "Don't leak elixir: cycle the cheapest card"
+     }
+    ]
+   }
+  }
+ ]
+}

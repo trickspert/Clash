@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">CR Helper (Sandbox)</string>
+    <string name="channel_capture">Screen analysis</string>
+    <string name="channel_overlay">Simulator</string>
+    <string name="notif_capture_title">CR Helper is analysing the screen</string>
+    <string name="notif_capture_text">Sandbox build. Hide the overlay or stop from here.</string>
+    <string name="notif_sim_title">CR Helper simulator running</string>
+    <string name="notif_sim_text">Synthetic match, no screen capture.</string>
+    <string name="action_toggle">Hide/Show</string>
+    <string name="action_dump">Dump frame</string>
+    <string name="action_stop">Stop</string>
+    <string name="capture_denied">Screen capture was not allowed.</string>
+</resources>

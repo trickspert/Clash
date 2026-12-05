@@ -52,3 +52,7 @@ echo "sdk.dir=/path/to/android-sdk" > local.properties
 ```
 
 Before you share the app publicly, replace the debug signing in `app/build.gradle.kts` with your own keystore.
+
+## Also in this repository: CR Helper (sandbox)
+
+`crhelper/` is a separate Gradle project: a real-time overlay prototype (MediaProjection + OpenCV + TFLite + ML Kit, decision engine with an FSM and a Kalman tracker, synthetic match simulator). It is a sandbox design artifact. Using it during real matches breaks the game's Terms of Service. See `crhelper/README.md`.
