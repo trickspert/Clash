@@ -1,0 +1,57 @@
+name: GlassCam APK
+
+on:
+  push:
+    paths:
+      - "GlassCam/**"
+      - ".github/workflows/glasscam.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: GlassCam
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Unit tests
+        run: ./gradlew --no-daemon testDebugUnitTest
+
+      - name: Build APK
+        run: ./gradlew --no-daemon assembleRelease
+
+      - name: Rename APK
+        run: |
+          mkdir -p out
+          cp app/build/outputs/apk/release/app-release.apk "out/GlassCam-1.0.0-${GITHUB_RUN_NUMBER}.apk"
+          ls -la out
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GlassCam-apk
+          path: GlassCam/out/*.apk
+
+      # A release gives a direct download link that works from the phone's browser.
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: glasscam-build-${{ github.run_number }}
+          name: GlassCam build ${{ github.run_number }}
+          target_commitish: ${{ github.sha }}
+          prerelease: true
+          files: GlassCam/out/*.apk
+          body: |
+            GlassCam test build from `${{ github.ref_name }}` @ `${{ github.sha }}`.
+            Download the APK on your phone and open it to install (allow "Install unknown apps" once).
