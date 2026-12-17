@@ -4,7 +4,7 @@ A minimalist camera for Galaxy phones, tuned for the S24 / S25 / S26 Ultra. The 
 
 ## Install
 
-1. Open the repository's **Releases** page on your phone and download the newest `GlassCam-1.0.0-N.apk` (each push builds one; the **Actions** tab also has it as an artifact).
+1. Open the repository's [latest release](https://github.com/trickspert/Clash/releases/latest) on your phone and download `GlassCam-<version>.apk`.
 2. Open the APK. Allow "Install unknown apps" for your browser once. Play Protect may warn because the APK is signed with a debug key: tap "Install anyway".
 3. Android 12 or newer is required. Glass refraction needs Android 13 or newer; on Android 12 the glass is blur only.
 
@@ -61,4 +61,9 @@ cd GlassCam
 ./gradlew testDebugUnitTest assembleRelease
 ```
 
-The CI workflow (`.github/workflows/glasscam.yml`) runs these on every push that touches `GlassCam/`.
+The CI workflow (`.github/workflows/glasscam.yml`) runs these on every push that touches `GlassCam/` and keeps the APK as a workflow artifact. To publish a release, update `RELEASE_NOTES.md` and `versionName`, then push a tag:
+
+```
+git tag glasscam-v1.0.1
+git push origin glasscam-v1.0.1
+```

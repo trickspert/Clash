@@ -1,16 +1,40 @@
-# Arena Coach
+# GlassCam + Arena Coach
+
+This repository holds two Android apps.
+
+| App | What it is | Download |
+|---|---|---|
+| **GlassCam** | Minimalist camera for Galaxy phones: iOS 26-style layout, Liquid Glass controls, live LUTs, Digicam mode | [Latest release](https://github.com/trickspert/Clash/releases/latest) |
+| Arena Coach | Records a match and gives post-match coaching | `dist/ArenaCoach-1.0.0.apk` |
+
+## GlassCam
+
+Tuned for the Galaxy S24 / S25 / S26 Ultra; runs on Android 12+.
+
+- Liquid Glass buttons that blur and refract the live preview
+- Smooth lens zoom (.6 / 1 / 2 / 3 / 5) with a fine zoom dial and haptic lens ticks
+- 10 built-in looks and `.cube` LUT import, graded live in preview, video and photos
+- Digicam mode: CCD Compact 2003, Flip Phone 2004, Point & Shoot 2007 with date stamp, Webcam 2001
+
+**Install:** open [Releases](https://github.com/trickspert/Clash/releases/latest) on your phone, download `GlassCam-<version>.apk`, open it and allow "Install unknown apps" once.
+
+Source, build steps and how it works: [`GlassCam/README.md`](GlassCam/README.md). A new release is published by pushing a tag named `glasscam-v<version>`.
+
+---
+
+## Arena Coach
 
 An Android app that records your screen while you play a match, then reviews the recording afterwards and tells you what you could have done better: which defenses to use, where to place them, when to place them, and how you spent your elixir.
 
 It **only watches**. It never taps, places cards or touches the game in any way, and analysis runs only after the match is over. That keeps it within the game's rules: a bot that plays for you during a live match is not allowed and gets accounts banned.
 
-## Install
+### Install
 
 1. Download `dist/ArenaCoach-1.0.0.apk` to your phone (Android 10 or newer).
 2. Open it. If asked, allow "Install unknown apps" for your browser or file manager.
 3. The APK is signed with a debug key, so Play Protect may warn you. Tap "Install anyway".
 
-## Use
+### Use
 
 1. **Settings → Anthropic API key.** Sign in at console.anthropic.com, go to API keys, and create one. The key is stored only on your phone and is sent only to `api.anthropic.com`.
 2. On the home screen, type your 8-card deck.
@@ -26,7 +50,7 @@ The report contains:
 - **How to defend what you faced**: for each opponent threat, the best answer from your deck, where to place it and when.
 - **Elixir** management notes, plus your **top tips** to practise.
 
-## How it works
+### How it works
 
 | Part | File |
 |---|---|
@@ -41,7 +65,7 @@ Each recording is kept in the app's private storage at `files/matches/<id>/`, wh
 
 Cost: one analysis with 30 frames sends roughly 30–40k input tokens. That works out to a few cents to roughly $0.30 per match at current Claude Opus 5.5 prices. You can change the frame count in Settings (8–60).
 
-## Build
+### Build
 
 You need JDK 17+ and an Android SDK with platform 35 and build-tools 35.
 
