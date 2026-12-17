@@ -163,14 +163,18 @@ fun CameraScreen(session: CameraSession, onImportLut: () -> Unit) {
     val swatches = remember { mutableStateMapOf<String, ImageBitmap>() }
     LaunchedEffect(session.luts) {
         val missing = session.luts.filter { it.id !in swatches }
-        withContext(Dispatchers.Default) {
-            if (ORIGINAL !in swatches) swatches[ORIGINAL] = renderSwatch(null)
-            DigicamStyle.entries.forEach { s ->
-                val k = "digi:${s.name}"
-                if (k !in swatches) swatches[k] = renderSwatch(null, s.look)
+        val have = swatches.keys.toSet()
+        val rendered = withContext(Dispatchers.Default) {
+            buildMap {
+                if (ORIGINAL !in have) put(ORIGINAL, renderSwatch(null))
+                DigicamStyle.entries.forEach { s ->
+                    val k = "digi:${s.name}"
+                    if (k !in have) put(k, renderSwatch(null, s.look))
+                }
+                missing.forEach { e -> runCatching { renderSwatch(e.lut) }.onSuccess { put(e.id, it) } }
             }
-            missing.forEach { e -> runCatching { renderSwatch(e.lut) }.onSuccess { swatches[e.id] = it } }
         }
+        swatches.putAll(rendered)
     }
 
     // ---- freeze-frame blur while the camera rebinds (mode / lens / format change)

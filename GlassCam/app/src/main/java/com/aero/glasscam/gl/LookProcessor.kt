@@ -107,7 +107,7 @@ class LookProcessor : SurfaceProcessor {
             st.setOnFrameAvailableListener(null)
             st.release()
             surface.release()
-            if (!released) GLES30.glDeleteTextures(1, intArrayOf(tex), 0)
+            if (!released && egl?.makeCurrentPbuffer() == true) GLES30.glDeleteTextures(1, intArrayOf(tex), 0)
             if (input === slot) input = null
         }
     }
