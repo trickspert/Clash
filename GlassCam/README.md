@@ -61,9 +61,4 @@ cd GlassCam
 ./gradlew testDebugUnitTest assembleRelease
 ```
 
-The CI workflow (`.github/workflows/glasscam.yml`) runs these on every push that touches `GlassCam/` and keeps the APK as a workflow artifact. To publish a release, update `RELEASE_NOTES.md` and `versionName`, then push a tag:
-
-```
-git tag glasscam-v1.0.1
-git push origin glasscam-v1.0.1
-```
+The CI workflow (`.github/workflows/glasscam.yml`) runs these on every push that touches `GlassCam/` and keeps the APK as a workflow artifact. To publish a release, bump `versionName` (and `versionCode`) in `app/build.gradle.kts` and update `RELEASE_NOTES.md`; the next push publishes release `glasscam-v<versionName>` with the APK. Pushing a `glasscam-v*` tag does the same.

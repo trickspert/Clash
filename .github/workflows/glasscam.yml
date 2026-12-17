@@ -1,7 +1,9 @@
 name: GlassCam APK
 
-# Branch pushes: test + build, APK kept as a workflow artifact.
-# Tags named glasscam-v* (e.g. glasscam-v1.0.0): same build, published as a GitHub Release.
+# Every push that touches GlassCam: test + build, APK kept as a workflow artifact.
+# Release: when app/build.gradle.kts has a versionName that has no release yet, the APK is
+# published as release "glasscam-v<versionName>". To ship a new version, bump versionName
+# (and versionCode) and update RELEASE_NOTES.md. Pushing a glasscam-v* tag also works.
 on:
   push:
     branches: ["**"]
@@ -37,19 +39,26 @@ jobs:
       - name: Build APK
         run: ./gradlew --no-daemon assembleRelease
 
-      - name: Name APK
+      - name: Name APK and decide on release
         id: apk
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p out
           if [[ "$GITHUB_REF" == refs/tags/glasscam-v* ]]; then
             VERSION="${GITHUB_REF_NAME#glasscam-v}"
-            NAME="GlassCam-$VERSION.apk"
-            echo "version=$VERSION" >> "$GITHUB_OUTPUT"
           else
-            NAME="GlassCam-dev-${GITHUB_RUN_NUMBER}.apk"
+            VERSION=$(sed -n 's/.*versionName *= *"\([^"]*\)".*/\1/p' app/build.gradle.kts | head -1)
           fi
-          cp app/build/outputs/apk/release/app-release.apk "out/$NAME"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          cp app/build/outputs/apk/release/app-release.apk "out/GlassCam-$VERSION.apk"
           ls -la out
+          if gh release view "glasscam-v$VERSION" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release glasscam-v$VERSION already exists, not publishing."
+            echo "publish=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+          fi
 
       - uses: actions/upload-artifact@v4
         with:
@@ -57,9 +66,11 @@ jobs:
           path: GlassCam/out/*.apk
 
       - name: Publish release
-        if: startsWith(github.ref, 'refs/tags/glasscam-v')
+        if: steps.apk.outputs.publish == 'true'
         uses: softprops/action-gh-release@v2
         with:
+          tag_name: glasscam-v${{ steps.apk.outputs.version }}
+          target_commitish: ${{ github.sha }}
           name: GlassCam ${{ steps.apk.outputs.version }}
           body_path: GlassCam/RELEASE_NOTES.md
           prerelease: false

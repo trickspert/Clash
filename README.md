@@ -18,7 +18,7 @@ Tuned for the Galaxy S24 / S25 / S26 Ultra; runs on Android 12+.
 
 **Install:** open [Releases](https://github.com/trickspert/Clash/releases/latest) on your phone, download `GlassCam-<version>.apk`, open it and allow "Install unknown apps" once.
 
-Source, build steps and how it works: [`GlassCam/README.md`](GlassCam/README.md). A new release is published by pushing a tag named `glasscam-v<version>`.
+Source, build steps and how it works: [`GlassCam/README.md`](GlassCam/README.md). A new release is published automatically when `versionName` in `GlassCam/app/build.gradle.kts` is bumped.
 
 ---
 
