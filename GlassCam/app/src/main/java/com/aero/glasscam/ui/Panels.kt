@@ -277,7 +277,7 @@ fun OptionsSheet(backdrop: Backdrop, session: CameraSession, onClose: () -> Unit
         add(Tile(GlassIcons.Mirror, "Mirror Front", if (session.mirrorFront) "On" else "Off", session.mirrorFront) { session.toggleMirror() })
         if (session.exposureStep > 0f) {
             val ev = session.exposureEv
-            add(Tile(GlassIcons.Sun, "Exposure", String.format(Locale.US, "%+.1f", ev), ev != 0f) { session.setExposureIndex(0) })
+            add(Tile(GlassIcons.Sun, "Exposure", String.format(Locale.US, "%+.1f", ev), ev != 0f) { session.applyExposureIndex(0) })
         }
         if (session.mode == CaptureMode.VIDEO) {
             add(Tile(GlassIcons.Hd, "Resolution", if (session.video4k) "4K" else "HD", session.video4k) { session.toggleVideo4k() })

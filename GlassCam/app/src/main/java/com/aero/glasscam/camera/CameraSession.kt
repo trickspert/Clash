@@ -315,10 +315,10 @@ class CameraSession(private val activity: ComponentActivity) {
             .apply { if (lock) disableAutoCancel() else setAutoCancelDuration(5, TimeUnit.SECONDS) }
             .build()
         cam.cameraControl.startFocusAndMetering(action)
-        if (!lock) setExposureIndex(0)
+        if (!lock) applyExposureIndex(0)
     }
 
-    fun setExposureIndex(i: Int) {
+    fun applyExposureIndex(i: Int) {
         if (exposureStep <= 0f) return
         val c = i.coerceIn(exposureMin, exposureMax)
         if (c == exposureIndex) return
@@ -329,7 +329,7 @@ class CameraSession(private val activity: ComponentActivity) {
     /** Exposure bias in EV for a 0-centred slider value. */
     fun setExposureEv(ev: Float) {
         if (exposureStep <= 0f) return
-        setExposureIndex((ev / exposureStep).roundToInt())
+        applyExposureIndex((ev / exposureStep).roundToInt())
     }
 
     val exposureEv: Float get() = exposureIndex * exposureStep
